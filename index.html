@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina di registrazione</title>
+
+</head> 
+<body>
+     <fieldset>
+    <h1>Benvenuti nella pagina di registrazione. </h1>
+        <fieldset>
+
+    <legend>Compila il modulo sottostante per registrarti. Per dubbi o informazioni, <a href="https://www.coordown.it/wordpress/wp-content/uploads/2021/10/Ragazzo-sorridente.jpg" target="_blank">contatta l'assistenza</a>.</legend>
+     <form>
+
+    <label for="nome">Nome:</label><br>
+    <input type="text" id="nome" name="nome"><br><br>
+
+    <label for="cognome">Cognome:</label><br>
+    <input type="text" id="cognome" name="cognome"><br><br>
+
+    <label>Sesso:</label><br>
+
+    <input type="radio" id="maschio" name="sesso" value="Maschio">
+    <label for="maschio">Maschio</label><br>
+
+    <input type="radio" id="femmina" name="sesso" value="Femmina">
+    <label for="femmina">Femmina</label><br><br>
+
+    <label for="scelta">Menu a tendina:</label><br>
+    <select id="scelta" name="scelta">
+      <option value="scelta1">Scelta 1</option>
+      <option value="scelta2">Scelta 2</option>
+      <option value="scelta3">Scelta 3</option>
+    </select><br><br>
+
+    <label for="commenti">Commenti:</label><br>
+    <textarea id="commenti" name="commenti" rows="4" cols="30"></textarea><br><br>
+
+    </fieldset>
+    <hr>
+    <button type="submit" formaction="invia.html">Invia</button>
+    <button type="reset">Cancella</button>
+
+  </form>
+        </fieldset>
+</body>
+</html>
